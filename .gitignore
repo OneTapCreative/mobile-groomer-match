@@ -1,0 +1,13 @@
+dist/
+public/
+node_modules/
+.vercel/
+.env*
+*.sqlite*
+*.log
+*.db
+.DS_Store
+.openai/
+*.pem
+*.key
+shared/coverage.js

@@ -1,0 +1,6 @@
+dist
+public
+.env*
+.openai
+*.db
+*.sqlite*

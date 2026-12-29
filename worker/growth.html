@@ -1,0 +1,199 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Growth & acquisition | Mobile Groomer Match</title><style>__CSS__
+.shell{max-width:1320px;width:94%;margin:auto}.top{display:flex;align-items:end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.6rem 0}.top h1{font-size:clamp(2rem,5vw,3.1rem);margin:.2rem 0}.filter{display:flex;gap:.6rem;align-items:end;flex-wrap:wrap}.filter input{min-width:140px}.filter label{font-size:.85rem}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.2rem 0}.metric{background:white;border:1px solid var(--line);padding:1rem;border-radius:14px}.metric strong{font-size:2rem;letter-spacing:-.05em;display:block;margin:.3rem 0}.metric span{color:var(--muted);font-size:.91rem}.panel{background:white;border:1px solid var(--line);padding:1.2rem;border-radius:14px;margin:1rem 0;min-width:0}.panel h2{margin:.15rem 0 .5rem}.table-wrap{overflow:auto}.table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:.93rem}.table th,.table td{text-align:left;border-bottom:1px solid var(--line);padding:.72rem .6rem}.table th{font-size:.83rem;color:var(--muted);font-weight:700}.table td.num,.table th.num{text-align:right;font-variant-numeric:tabular-nums}.panel-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.funnel{display:grid;gap:.7rem}.funnel-row{display:grid;grid-template-columns:130px 1fr 50px;gap:.65rem;align-items:center;font-size:.91rem}.rail{height:18px;border-radius:6px;background:#eaf0eb;overflow:hidden}.bar{height:100%;background:var(--green);border-radius:6px}.small{font-size:.86rem;color:var(--muted);line-height:1.5}.goal{background:#eff7f1;padding:1rem;border-radius:10px;margin:1rem 0}.goal strong{font-size:1.35rem}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.linkbox{overflow-wrap:anywhere;background:#f4f7f4;border-radius:8px;padding:.75rem;margin:1rem 0;min-height:3rem}.note{font-size:.95rem}.statusline{padding:.75rem 0;color:var(--muted)}.tiny{font-size:.8rem}.danger{background:#fff;color:#9e3329;border-color:#d7b0a9}.tabs{display:flex;gap:.6rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--line)}.tabs button{border:0;background:transparent;font-size:.96rem;padding:.7rem .6rem;border-bottom:3px solid transparent}.tabs button.active{color:var(--green);border-color:var(--green);font-weight:800}.section{margin-top:0!important}.panel form input,.panel form select{margin-bottom:.45rem}.goal-flex{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.panel button{white-space:normal}main{padding-bottom:3rem}@media(max-width:820px){.panel-grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}}@media(max-width:450px){.metric strong{font-size:1.55rem}.metric{padding:.75rem}.formrow{grid-template-columns:1fr}.funnel-row{grid-template-columns:94px 1fr 35px}}
+.month-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.7rem;margin:1.6rem 0 1rem}
+.month-head h2{font-size:clamp(1.65rem,4vw,2.35rem);margin:0;letter-spacing:-.04em}
+.month-head label{display:flex;align-items:center;gap:1rem;white-space:nowrap}
+.profit-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;font-variant-numeric:tabular-nums}
+.target-card,.cash-breakdown{padding:clamp(1rem,3vw,2rem);border-radius:16px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.target-card{background:var(--ink);color:white}
+.target-card .eyebrow{color:#c2f0d5}
+.target-card strong{font-size:clamp(1.75rem,4vw,3.6rem);line-height:1.2;letter-spacing:-.045em;margin:1rem 0;overflow-wrap:anywhere}
+.target-card p{margin:.8rem 0 0;color:#e4f2e9}
+.target-card progress{width:100%;height:12px;accent-color:#92e1b5;border:none;border-radius:10px;overflow:hidden;background:#ffffff33}
+.target-card progress::-webkit-progress-bar{background:#ffffff33}
+.target-card progress::-webkit-progress-value{background:#92e1b5}
+.cash-breakdown{background:var(--pale);gap:.8rem}
+.cash-breakdown div{display:flex;justify-content:space-between;gap:.7rem;align-items:baseline;flex-wrap:wrap}
+.cash-breakdown div:last-child{border-top:1px solid #a9cabb;padding-top:.75rem}
+.cash-breakdown strong{font-size:1.18rem;overflow-wrap:anywhere}
+#monthly-data .panel p{margin:.65rem 0}.tabs button{color:var(--ink)}
+#month-status:empty,#budget-status:empty{display:none}
+.metric,.formrow>*{min-width:0}.metric strong,.goal strong{overflow-wrap:anywhere}
+#referral-model .goal strong{display:block}
+@media(max-width:820px){.profit-grid{grid-template-columns:1fr}.nav{flex-wrap:wrap}.nav-links{justify-content:start}.month-head label{white-space:normal}.shell{width:92%}.tabs{gap:0}.panel{padding:1rem}.filter label{min-width:0;flex:1}}
+</style></head><body><header class="shell nav"><a class="brand" href="/" style="text-decoration:none"><span class="brand-mark">🐾</span><span>Mobile<br>Groomer Match</span></a><nav class="nav-links"><a href="/dashboard">Lead dashboard</a><a href="/operations">Operations</a><a href="/recruitment">Recruitment</a><a href="/">Customer site</a></nav></header>
+<main class="shell"><div class="top"><div><div class="eyebrow">Owner growth dashboard</div><h1>Revenue &amp; growth</h1></div><a href="/billing" class="secondary">Review statements</a></div>
+<div class="tabs" role="tablist"><button class="active" type="button" data-tab="profit">Monthly profit</button><button type="button" data-tab="performance">Acquisition</button><button type="button" data-tab="campaigns">Campaigns &amp; links</button><button type="button" data-tab="costs">Cost ledger</button><button type="button" data-tab="local">Local SEO</button></div>
+<section id="profit">
+ <div class="month-head">
+  <div><h2>Monthly profit</h2><span id="month-label" class="small">Pacific time · By payment date</span></div>
+  <label>Report month<input type="month" id="month" required pattern="[0-9]{4}-[0-9]{2}" placeholder="YYYY-MM"></label>
+ </div>
+ <p class="small" id="month-status" role="status">Loading monthly totals…</p>
+ <div id="monthly-data" class="hidden">
+  <div class="profit-grid">
+   <section class="target-card">
+    <div class="eyebrow">Pre-tax profit · $1,000 goal</div>
+    <strong id="profit-value">—</strong>
+    <progress id="profit-progress" aria-label="Monthly pre-tax profit target" value="0" max="100000"></progress>
+    <p id="profit-gap"></p>
+   </section>
+   <div class="cash-breakdown">
+    <div><span>Referral revenue collected</span><strong id="cash-in"></strong></div>
+    <div><span>Acquisition costs</span><strong id="ad-cost"></strong></div>
+    <div><span>Other expenses</span><strong id="other-total"></strong></div>
+    <div><span>Total recorded costs</span><strong id="cost-total"></strong></div>
+   </div>
+  </div>
+  <div class="panel-grid">
+   <section class="panel">
+    <h2>Expense budget</h2>
+    <p id="budget-delta"></p>
+    <form id="budget-form">
+     <div class="formrow">
+      <label>Monthly budget ($)<input id="budget" type="number" step=".01" min="0" max="1000000" required></label>
+      <label>Other costs to date ($)<input id="other-costs" type="number" step=".01" min="0" max="1000000" placeholder="Not recorded"></label>
+     </div>
+     <p class="small">Each month starts with a $150 budget. Include hosting, processing fees and refunds in other costs. Don’t repeat ads from the cost ledger. Enter 0 to confirm no other expenses.</p>
+     <button class="btn" id="save-budget">Save month</button>
+     <button type="button" class="secondary" id="show-costs">Cost ledger</button>
+     <p class="small" id="budget-status" role="status"></p>
+    </form>
+   </section>
+   <section class="panel">
+    <h2>Revenue needed</h2>
+    <p class="small">Cover the $1,000 goal plus the full budget or recorded costs, whichever is higher.</p>
+    <div class="goal"><strong id="revenue-target"></strong><p id="revenue-gap"></p></div>
+    <p id="remaining-jobs"></p>
+    <p class="small">These are alternatives. A mix of plans falls in between. Free referrals and unpaid invoices don’t count toward cash collected.</p>
+   </section>
+  </div>
+ </div>
+<section id="referral-model" class="panel">
+<h2>Referral revenue planner</h2>
+<p class="muted">Try a month of verified, eligible first visits. This estimate assumes equal volume per business and full collection. It does not change pricing or use your sales history.</p>
+<div class="panel-grid">
+<div><div class="formrow"><label>Founding businesses<input type="number" min="0" max="10" step="1" value="10" id="model-founders" required></label>
+<label>Standard businesses<input type="number" min="0" max="1000" step="1" value="5" id="model-standard" required></label></div>
+<div class="formrow"><label>New clients per business<input type="number" min="0" max="100" step="1" value="5" id="model-volume" required></label>
+<label>Free visits left per business<select id="model-credits"><option value="3">3 · just starting</option><option value="2">2</option><option value="1">1</option><option value="0" selected>0 · credits used</option></select></label></div></div>
+<div class="goal" aria-live="polite"><span>Potential monthly referral fees</span><strong id="referral-gross"></strong><p id="referral-split"></p>
+<p class="small">Rates: $15 founding and $20 standard. Credits are one-time, not monthly.</p></div></div>
+<p id="projected-profit" aria-live="polite"></p></section>
+</section>
+<div id="period" class="hidden"><div class="top"><h2>Customer acquisition</h2><form id="date-filter" class="filter"><label>From<input id="from" type="date" required></label><label>Through<input id="to" type="date" required></label><button class="btn" type="submit">Apply dates</button></form></div><p class="small" id="feedback" role="status">Loading acquisition records…</p>
+</div>
+<section id="performance" class="hidden"><div class="metrics">
+<div class="metric"><span>Tracked sessions</span><strong id="visits">—</strong><span id="starts">Form starts —</span></div>
+<div class="metric"><span>Customer requests</span><strong id="requests">—</strong><span id="conversion">Request rate —</span></div>
+<div class="metric"><span>Verified appointments</span><strong id="verified">—</strong><span id="close-rate">Verification rate —</span></div>
+<div class="metric"><span>Fees collected</span><strong id="collected">—</strong><span>Payment date in period</span></div>
+<div class="metric"><span>Recorded acquisition spend</span><strong id="spend">—</strong><span id="cost-entries">Cost entries —</span></div>
+<div class="metric"><span>Spend per request</span><strong id="cpl">—</strong><span>Recorded spend only</span></div>
+<div class="metric"><span>Spend per verified job</span><strong id="cpa">—</strong><span>Recorded spend only</span></div>
+<div class="metric"><span>Cash less recorded spend</span><strong id="net">—</strong><span>Not net profit; excludes other costs</span></div>
+</div><div class="panel-grid"><div class="panel"><h2>Request funnel</h2><p class="small">Sessions and form stages are counted once per browsing session. Requests and outcomes are counted by request submission date; payments use payment date.</p><div class="funnel" id="funnel"></div></div><div class="panel">
+<h2>Referral conversion</h2>
+<p class="small">Of requests submitted in this period, how many led to a paid referral fee? Outcomes update as partners pay. Test records are excluded.</p>
+<div id="conversion-list" class="cash-breakdown"></div>
+<p class="small">Free visits count toward verified appointments, not paid referrals. A dash means there’s no denominator.</p>
+</div></div>
+<div class="panel"><h2>Channel performance</h2><p class="small">Only traffic labels we can classify are shown; unattributed includes historical requests. A dash indicates a missing denominator or no recorded costs, not proven zero cost.</p><div class="table-wrap" id="channels"></div></div><div class="panel-grid"><div class="panel"><h2>Demand by service city</h2><div class="table-wrap" id="cities"></div></div><div class="panel"><h2>Landing page performance</h2><div class="table-wrap" id="pages"></div></div></div></section>
+<section id="campaigns" class="hidden"><div class="panel-grid"><div class="panel"><h2>Campaign link builder</h2><p class="small">Create a first-party tagged URL to share after the pilot opens. Do not put contact details in campaign labels.</p><form id="link-form"><label>Channel<select id="link-channel"><option value="google_cpc">Google Ads</option><option value="facebook">Facebook</option><option value="instagram">Instagram</option><option value="nextdoor">Nextdoor</option><option value="referral">Referral</option><option value="other">Other</option></select></label><label>Landing page<select id="link-page"><option value="/">Main request page</option><option value="/mobile-grooming/stockton">Stockton</option><option value="/mobile-grooming/manteca">Manteca</option><option value="/mobile-grooming/lathrop">Lathrop</option><option value="/mobile-grooming/tracy">Tracy</option><option value="/mobile-grooming/lodi">Lodi</option></select></label><label>Campaign label<input id="link-campaign" required maxlength="40" pattern="[a-z0-9][a-z0-9_-]{0,39}" placeholder="stockton-launch"></label><button type="submit" class="btn">Generate tracking link</button></form><div class="linkbox" id="link-result">Your link appears here.</div><button class="secondary" id="copy" disabled>Copy link</button><p class="small" id="copy-status" role="status"></p></div><div class="panel"><h2>Campaign strategy</h2><p><strong>Start organic:</strong> publish helpful posts in permitted local channels, with a separate link for each city and source.</p><p><strong>Measure:</strong> track accepted requests, verified jobs and collected fees. Compare costs only when spending is recorded.</p><p><strong>Scale after proof:</strong> prioritize one city with groomer capacity; paid ads should wait until the pilot has a measured conversion rate and a tested payment workflow.</p></div></div><div class="panel"><h2>Campaign results</h2><div class="table-wrap" id="campaign-table"></div></div></section>
+<section id="costs" class="hidden"><div class="panel-grid"><div class="panel"><h2>Record an acquisition cost</h2><p class="small">Manual entry only. No advertising account connected and no payment is initiated.</p><form id="cost-form"><div class="formrow"><label>Cost date<input type="date" id="cost-day" required></label><label>Amount (USD)<input id="cost-amount" type="number" min=".01" max="100000" step=".01" required placeholder="0.00"></label></div><label>Channel<select id="cost-channel"><option>Google Ads</option><option>Facebook</option><option>Instagram</option><option>Nextdoor</option><option>Referral</option><option>Organic search</option><option>Direct</option><option>Other</option><option>Unattributed</option></select></label><label>Campaign (optional)<input id="cost-campaign" maxlength="40" pattern="[a-z0-9][a-z0-9_-]{0,39}" placeholder="stockton-launch"></label><label>Description<input id="cost-description" maxlength="160" placeholder="Ad spend or printing"></label><button class="btn" type="submit" id="save-cost">Save cost</button><p class="small" id="cost-status" role="status"></p></form></div><div class="panel"><h2>Spend discipline</h2><p>Enter actual cost after it is incurred, not your planned budget. Acquisition costs also count toward monthly profit. Match the channel and campaign names to the URL builder. Compare spend to verified jobs, not only to clicks.</p><p>Cash less recorded spend is not net profit. Taxes, payment fees, hosting, refunds, and other expenses are not automatically deducted.</p></div></div><div class="panel"><h2>Recorded costs</h2><div class="table-wrap" id="cost-table"></div></div></section>
+<section id="local" class="hidden"><div class="panel"><h2>Local search landing pages</h2><p>Unique city pages include the actual request form with the city selected, local visit preparation guidance and an honest availability disclaimer. Only the home, application and local service pages are listed in the sitemap. Private tools require authorization.</p><div class="table-wrap" id="seo-table"></div></div><div class="panel"><h2>Public launch checklist</h2><ul><li>Confirm real approved provider capacity and signed partner terms for each pilot city.</li><li>Set up a business contact address and transactional email delivery; verify booking and invoice notifications.</li><li>Run a real consented end-to-end pilot; check privacy, cancellation and payment terms.</li><li>Verify the property in Google Search Console and submit /sitemap.xml. Check the public pages before advertising.</li><li>Use actual Search Console impressions and clicks plus request conversion; do not invent keyword volumes or publish thin pages for unsupported cities.</li></ul></div></section>
+</main><script>
+const $=id=>document.getElementById(id),money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n/100),ratio=(a,b)=>b?Math.round(a/b*100)+'%':'—',number=n=>Number(n||0).toLocaleString('en-US'),day=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());let state=null,generated='',costId='';
+const node=(tag,txt,cls)=>{const x=document.createElement(tag);if(txt!==undefined)x.textContent=txt;if(cls)x.className=cls;return x};
+async function api(path,method='GET',body){const r=await fetch(path,{method,headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,cache:'no-store'});const v=await r.json();if(!r.ok)throw Error(v.error||'Request failed.');return v}
+function table(id,heads,rows){const wrap=$(id);wrap.replaceChildren();if(!rows.length){wrap.append(node('p','No records for this date range.','small'));return}const t=node('table',undefined,'table'),thead=node('thead'),hr=node('tr');heads.forEach(x=>hr.append(node('th',x)));thead.append(hr);t.append(thead);const body=node('tbody');for(const r of rows){const tr=node('tr');for(const item of r){const td=node('td');if(item instanceof HTMLElement)td.append(item);else td.textContent=String(item??'—');tr.append(td)}body.append(tr)}t.append(body);wrap.append(t)}
+function total(k){return state.channels.reduce((a,r)=>a+Number(r[k]||0),0)}
+function modelValues(f,s,n,k){
+ const jobs=Math.max(0,n-k),total=f+s;
+ return {jobs:jobs*total,credits:Math.min(n,k)*total,founding:f*jobs*15,standard:s*jobs*20}
+}
+function renderProjection(){
+ const inputs=['model-founders','model-standard','model-volume','model-credits'].map($);
+ if(inputs.some(x=>x.value===''||!Number.isInteger(Number(x.value))||!x.validity.valid)){
+  $('referral-gross').textContent='Check inputs';$('referral-split').textContent='Use whole numbers within each field’s limits.';$('projected-profit').textContent='';return
+ }
+ const r=modelValues(...inputs.map(i=>Number(i.value)));
+ $('referral-gross').textContent=money((r.founding+r.standard)*100);
+ $('referral-split').textContent=r.credits+' free visits · '+r.jobs+' billable visits · '+money(r.founding*100)+' founding + '+money(r.standard*100)+' standard';
+ $('projected-profit').textContent=monthData?'With the saved '+money(monthData.budget)+' expense budget, projected pre-tax profit is '+money((r.founding+r.standard)*100-monthData.budget)+'.':'';
+
+}
+let monthData=null,latestMonth=0;
+$('referral-model').oninput=renderProjection;renderProjection();
+
+function showMonth(d){
+ monthData=d;
+ $('month').value=d.month;
+ $('month-label').textContent=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'long',year:'numeric'}).format(new Date(d.month+'-01T00:00:00Z'))+' · Pacific time · By payment date';
+ $('budget').value=(d.budget/100).toFixed(2);
+ $('other-costs').value=d.other===null?'':(d.other/100).toFixed(2);
+ $('cash-in').textContent=money(d.revenue);
+ $('ad-cost').textContent=money(d.acquisition);
+ $('other-total').textContent=d.other===null?'Not entered':money(d.other);
+ const spent=d.acquisition+(d.other??0);
+ $('cost-total').textContent=money(spent);
+ $('budget-delta').textContent=money(Math.abs(d.budget-spent))+(spent>d.budget?' over budget':' left in budget')+' based on recorded costs.';
+ $('profit-value').textContent=d.profit===null?'Not calculated':money(d.profit);
+ $('profit-progress').max=d.target;
+ $('profit-progress').value=Math.max(0,Math.min(d.target,d.profit??0));
+ $('profit-gap').textContent=d.profit===null?'Confirm other costs to see pre-tax profit.':
+   (d.profit>=d.target?'Goal reached':money(d.target-d.profit)+' to goal')+' · Cash collected less recorded expenses, before tax.';
+ $('revenue-target').textContent=money(d.required)+' in monthly fees';
+ $('revenue-gap').textContent=number(d.paid)+' paid referrals · '+money(d.gap)+' still needed';
+ $('remaining-jobs').textContent=d.gap?'To close the gap: '+number(Math.ceil(d.gap/d.rates.founding))+' more founding referrals at '+money(d.rates.founding)+' or '+number(Math.ceil(d.gap/d.rates.standard))+' standard at '+money(d.rates.standard)+'.':'Revenue covers the goal and planned costs.';
+ $('monthly-data').classList.remove('hidden');
+ renderProjection();
+}
+async function loadMonth(msg=''){
+ const seq=++latestMonth;
+ monthData=null;
+ $('monthly-data').classList.add('hidden');
+ $('month-status').textContent='Loading monthly totals…';
+ $('budget-status').textContent='';
+ try{
+  const data=await api('/api/admin/growth/month?month='+encodeURIComponent($('month').value));
+  if(seq!==latestMonth)return;
+  showMonth(data);
+  $('month-status').textContent=msg;
+ }catch(e){if(seq===latestMonth)$('month-status').textContent=e.message}
+}
+$('month').value=day().slice(0,7);
+$('month').max=$('month').value;
+$('month').min='2000-01';
+$('month').onchange=()=>{if(!$('month').value)$('month').value=day().slice(0,7);loadMonth()};
+$('budget-form').oninput=()=>{$('budget-status').textContent='Unsaved changes. Figures reflect saved amounts.'};
+$('budget-form').onsubmit=async e=>{
+ e.preventDefault();
+ if(!monthData||monthData.month!==$('month').value)return;
+ const fields=['save-budget','budget','other-costs','month'].map($);
+ fields.forEach(x=>x.disabled=true);
+ try{
+  await api('/api/admin/growth/month','PATCH',{month:monthData.month,budget_cents:Math.round($('budget').valueAsNumber*100),
+   other_cents:$('other-costs').value===''?null:Math.round($('other-costs').valueAsNumber*100)});
+  await loadMonth('Monthly expenses saved.');
+ }catch(e){$('budget-status').textContent=e.message}
+ finally{fields.forEach(x=>x.disabled=false)}
+};
+$('show-costs').onclick=()=>document.querySelector('[data-tab="costs"]').click();
+function render(){const v=total('visits'),r=total('requests'),j=total('verified'),s=total('spend'),e=total('cost_entries'),c=total('collected');$('visits').textContent=number(v);$('starts').textContent=number(total('starts'))+' form starts';$('requests').textContent=number(r);$('conversion').textContent='Requests / sessions: '+ratio(r,v);$('verified').textContent=number(j);$('close-rate').textContent='Requests verified: '+ratio(j,r);$('collected').textContent=money(c);$('spend').textContent=money(s);$('cost-entries').textContent=e?number(e)+' cost entries':'No costs recorded';$('cpl').textContent=e&&r?money(s/r):'—';$('cpa').textContent=e&&j?money(s/j):'—';$('net').textContent=e?money(c-s):'—';const f=$('funnel');f.replaceChildren();const stages=[['Sessions',v],['Started form',total('starts')],['Pet details',total('step2')],['Contact step',total('step3')],['Requests',r],['Matched or beyond',total('matched')],['Booked or beyond',total('booked')],['Verified',j],['Billable',total('billable')],['Fee collected',total('converted')]];const max=Math.max(1,...stages.map(x=>x[1]));for(const [label,n] of stages){const row=node('div',undefined,'funnel-row'),rail=node('div',undefined,'rail'),bar=node('div',undefined,'bar');bar.style.width=100*n/max+'%';rail.append(bar);row.append(node('span',label),rail,node('strong',number(n)));f.append(row)}
+const conversions=$('conversion-list');conversions.replaceChildren();
+const eligible=total('billable'),paid=total('converted');
+for(const [label,value] of [['Free credits applied',number(total('introductory'))],['Verified to billable',ratio(eligible,j)],['Billable to paid',ratio(paid,eligible)],['Request to paid',number(paid)+' / '+number(r)+' · '+ratio(paid,r)]]){
+ const row=node('div');row.append(node('span',label),node('strong',value));conversions.append(row)
+}
+table('channels',['Channel','Sessions','Requests','Verified','Request to paid','Collected','Recorded spend','Cost / request'],state.channels.map(x=>[x.channel,number(x.visits),number(x.requests),number(x.verified),ratio(x.converted,x.requests),money(x.collected),x.cost_entries?money(x.spend):'—',x.cost_entries&&x.requests?money(x.spend/x.requests):'—']));
+table('cities',['City','Requests','Waiting now','Verified'],state.cities.map(x=>[x.city,number(x.requests),number(x.waiting),number(x.verified)]));table('pages',['Landing page','Sessions','Requests'],state.pages.map(x=>[x.landing_page||'Unattributed',number(x.visits),number(x.requests)]));table('campaign-table',['Channel','Campaign','Requests','Verified','Cohort fees paid','Spend'],state.campaigns.map(x=>[x.channel,x.campaign||'Untagged',number(x.requests),number(x.verified),money(x.cohort_paid||0),x.spend===undefined?'—':money(x.spend)]));
+table('cost-table',['Day','Channel','Campaign','Description','Amount','Action'],state.costs.map(x=>{const del=node('button','Remove','secondary danger tiny');del.onclick=async()=>{if(!confirm('Remove this recorded cost?'))return;del.disabled=true;try{await api('/api/admin/costs/'+x.id,'DELETE');await Promise.all([load('Cost removed.'),loadMonth()])}catch(e){$('feedback').textContent=e.message;del.disabled=false}};return[x.day,x.channel,x.campaign||'—',x.description||'—',money(x.amount_cents),del]}))}
+async function load(msg){try{const q=$('from').value&&$('to').value?'?from='+$('from').value+'&to='+$('to').value:'';state=await api('/api/admin/growth'+q);$('from').value=state.range.from;$('to').value=state.range.to;render();$('feedback').textContent=msg||'Reporting '+state.range.from+' through '+state.range.to+' · Pacific time.'}catch(e){$('feedback').textContent=e.message}}
+$('date-filter').onsubmit=e=>{e.preventDefault();load()};
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-selected',String(x===b))});$('period').classList.toggle('hidden',b.dataset.tab==='profit');for(const id of ['profit','performance','campaigns','costs','local'])$(id).classList.toggle('hidden',id!==b.dataset.tab)});
+$('link-form').onsubmit=e=>{e.preventDefault();const channel=$('link-channel').value,u=new URL($('link-page').value,'https://mobile-groomer-match.mrpinoy12.chatgpt.site');u.searchParams.set('utm_source',channel==='google_cpc'?'google':channel);u.searchParams.set('utm_medium',channel==='google_cpc'?'cpc':'referral');u.searchParams.set('utm_campaign',$('link-campaign').value);generated=u.href;$('link-result').textContent=generated;$('copy').disabled=false;$('copy-status').textContent=''};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(generated);$('copy-status').textContent='Link copied.'}catch(e){$('copy-status').textContent='Select and copy the link above.'}};
+$('cost-day').value=day();$('cost-day').max=day();$('cost-form').onsubmit=async e=>{e.preventDefault();const b=$('save-cost');b.disabled=true;if(!costId)costId=crypto.randomUUID();try{await api('/api/admin/costs','POST',{id:costId,day:$('cost-day').value,channel:$('cost-channel').value,campaign:$('cost-campaign').value,amount_cents:Math.round(Number($('cost-amount').value)*100),description:$('cost-description').value});costId='';$('cost-amount').value='';$('cost-description').value='';$('cost-status').textContent='Cost saved.';await Promise.all([load('Cost saved.'),loadMonth()])}catch(e){$('cost-status').textContent=e.message}finally{b.disabled=false}};
+const localCities=['Stockton','Manteca','Lathrop','Tracy','Lodi'];table('seo-table',['City','Primary keyword theme','Page'],localCities.map(city=>{const a=node('a','Preview city page');a.href='/mobile-grooming/'+city.toLowerCase();return[city,'mobile pet grooming '+city.toLowerCase(),a]}));loadMonth();load();
+</script></body></html>

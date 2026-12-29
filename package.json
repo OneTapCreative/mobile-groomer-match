@@ -1,0 +1,15 @@
+{
+  "name": "mobile-groomer-match",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/public.mjs",
+    "test": "node scripts/public.mjs && node scripts/build.mjs --fixtures && node scripts/test.mjs && node --test scripts/public.test.mjs",
+    "dev": "node scripts/public.mjs && node scripts/local.mjs",
+    "test:worker": "node scripts/build.mjs --fixtures && node scripts/test.mjs",
+    "dev:worker": "node scripts/build.mjs && node scripts/preview.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

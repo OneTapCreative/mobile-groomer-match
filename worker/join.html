@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="<!--JOIN_URL-->"><meta name="description" content="Independent mobile groomers around Stockton and Manteca: your first three eligible new clients are free. See rates and apply."><title>Become a groomer partner | Mobile Groomer Match</title><style>__CSS__
+.referral-intro,.example-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.6rem,5vw,4.8rem);align-items:center}
+.referral-intro{padding:clamp(1.8rem,5vw,4rem) 0 2.5rem}
+.referral-copy h1{font-size:clamp(2.5rem,5.1vw,4.35rem);line-height:1.03;letter-spacing:-.055em;margin:.65rem 0 1.2rem;max-width:13ch}
+.referral-copy p,.example-wrap p{color:var(--muted);margin:.5rem 0 1rem}
+.referral-copy p{max-width:33rem;font-size:1.08rem}.referral-copy .btn{margin-top:.55rem}
+.rate-sheet{background:var(--ink);color:#fff;padding:clamp(1.25rem,3vw,2.15rem);border-radius:22px}
+.rate-heading{font-size:.96rem;color:#afebc9;font-weight:700}
+.rate-sheet h2,.example-wrap h2{font-size:clamp(1.5rem,3vw,2.15rem);letter-spacing:-.04em;line-height:1.16;margin:.7rem 0}
+.rate-sheet p{color:#edf5ee;margin:.6rem 0}.rate-sheet .rate-fine{font-size:.95rem;margin-bottom:0}
+.rate-sheet dl,.example-wrap dl{margin:.65rem 0}
+.rate-sheet dl>div,.example-wrap dl>div{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff50;gap:1rem;padding:.75rem 0}
+.rate-sheet dt,.example-wrap dt{font-weight:750;font-size:1.06rem}
+.rate-sheet small{display:block;color:#e1eee5;font-weight:400;font-size:.92rem}
+.rate-sheet dd,.example-values dd{margin:0;font-size:1.9rem;font-weight:750;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.example-wrap{background:var(--pale);padding:clamp(1.25rem,3vw,2.15rem);border-radius:20px}
+.example-wrap label{display:flex;justify-content:space-between;font-size:1.06rem}
+#calc-count{width:100%;padding:0;min-height:2rem;accent-color:var(--green);cursor:pointer;margin:0;border:none;background:none}
+#client-total{color:var(--green);font-weight:850}#breakdown{font-weight:700;color:var(--green);margin:.25rem 0}
+.example-values dl>div{border-color:#bcd6c8;padding:.35rem 0}
+.program-rules{margin:1.6rem auto 2.7rem;max-width:860px}
+.program-rules details{border-bottom:1px solid var(--line);padding:1rem .2rem}
+.program-rules summary{font-weight:750;cursor:pointer;font-size:1.09rem}
+.program-rules p{margin:.5rem 0;color:var(--muted)}
+#application{scroll-margin-top:1rem;margin-bottom:3rem}#application h2{margin-top:.2rem}
+@media(max-width:780px){.referral-intro,.example-wrap{grid-template-columns:1fr;gap:1.15rem}.referral-intro{padding:1.8rem 0 1.2rem}.referral-copy h1{max-width:16ch}.referral-copy p{font-size:1rem}.referral-copy .btn{margin:.25rem 0}.example-wrap dl{margin-bottom:0}.rate-sheet dd,.example-values dd{font-size:1.6rem}.program-rules{margin:1rem auto 2rem}}
+@media(max-width:430px){.partner-join .brand{font-size:.98rem}.partner-join .nav-links{gap:.75rem}.partner-join .nav-links a{font-size:.88rem}.partner-join .nav{gap:.5rem}.partner-join .nav-links a[href="/"]{display:none}}
+</style></head><body class="partner-join"><header class="container nav"><a class="brand" href="/" style="text-decoration:none"><span class="brand-mark">🐾</span><span>Mobile<br>Groomer Match</span></a><nav class="nav-links"><a href="/">Home</a><a href="/partner">Partner portal</a></nav></header><main class="container">
+<section class="referral-intro" aria-labelledby="partner-head">
+ <div class="referral-copy">
+  <div class="eyebrow">For independent mobile groomers</div>
+  <h1 id="partner-head">Fill an opening on your route.</h1>
+  <p>Pick the cities, pets and services that fit your schedule. Check your partner portal for new requests. Each offer is yours alone for 24 hours unless you decline it sooner.</p>
+  <p>You set your prices and collect payment directly. When a client comes back, you keep the entire booking.</p>
+  <a href="#application" class="btn button-link">Apply to join</a>
+ </div>
+ <aside class="rate-sheet" aria-label="New business pricing">
+  <div class="rate-heading">__PLAN_NOTE__</div>
+  <h2>No referral fee for your first __FREE_VISITS__ new clients.</h2>
+  <p>No monthly dues, listing fees or charges for leads. After your one-time credits:</p>
+  <dl>
+   <div><dt>Founding <small>First __FOUNDER_COUNT__ approved businesses</small></dt><dd>$__FOUNDER_FEE__</dd></div>
+   <div><dt>Standard <small>New businesses after that</small></dt><dd>$__STANDARD_FEE__</dd></div>
+  </dl>
+  <p class="rate-fine">One fee per verified, completed and paid first visit. Applying doesn’t reserve a rate. We confirm your terms in writing before approval.</p>
+ </aside>
+</section>
+<section class="example-wrap" aria-labelledby="example-title">
+ <div>
+  <h2 id="example-title">What would I pay?</h2>
+  <p class="muted">Count only eligible new clients, not requests. This example assumes you’re starting with all __FREE_VISITS__ credits.</p>
+  <label for="calc-count">New clients <output for="calc-count" id="client-total">8</output></label>
+  <input type="range" id="calc-count" min="0" max="30" step="1" value="8">
+ </div>
+ <div class="example-values" aria-live="polite">
+  <p id="breakdown">3 free · 5 billable</p>
+  <dl><div><dt>Founding fees</dt><dd id="founding-price">$75</dd></div>
+  <div><dt>Standard fees</dt><dd id="standard-price">$100</dd></div></dl>
+ </div>
+</section>
+<section class="program-rules" aria-label="How referrals work">
+ <details open><summary>What counts as a new client?</summary>
+ <p>A new customer we refer to your business must complete and pay for their first visit within 60 days of the referral. We verify the visit and review eligibility before applying a credit or fee. The first __FREE_VISITS__ qualifying visits are free once per business, not every month.</p></details>
+ <details><summary>What if a request doesn’t turn into a visit?</summary>
+ <p>Declines, cancellations, no-shows, duplicates, existing customers, repeat appointments and fully refunded visits don’t count. You can pause new requests at any time. We don’t guarantee bookings.</p></details>
+ <details><summary>How do I get paid and review fees?</summary>
+ <p>Pet owners pay you directly. We prepare weekly statements with each reviewed appointment and credit. You have three business days after delivery to raise a dispute. Disputed amounts are held for review. Applying does not authorize a charge.</p></details>
+</section>
+
+<section id="application" class="card centered"><h2>Partner application</h2>
+<p class="muted">Apply once per business. We check your coverage, availability and credentials. You’ll see the exact rate in a separate written agreement before we activate your account.</p>
+<form id="apply"><div class="row"><div><label>Business name<input name="business" required maxlength="120"></label></div><div><label>Contact name<input name="contact" required maxlength="100" autocomplete="name"></label></div><div><label>Business email (use your ChatGPT sign-in email)<input name="email" required type="email" maxlength="254" autocomplete="email"></label></div><div><label>Phone<input name="phone" required type="tel" maxlength="25"></label></div></div><label>Website or social profile (optional)<input name="website" type="url" maxlength="250" placeholder="https://"></label><fieldset style="border:0;padding:0"><legend>Service areas</legend><div class="checks">__CHECK_CITIES__</div></fieldset><fieldset style="border:0;padding:0"><legend>Pets served</legend><div class="checks">__CHECK_PETS__</div></fieldset><fieldset style="border:0;padding:0"><legend>Pet sizes accepted</legend><div class="checks">__CHECK_SIZES__</div></fieldset><fieldset style="border:0;padding:0"><legend>Services offered</legend><div class="checks">__CHECK_SERVICES__</div></fieldset><fieldset style="border:0;padding:0"><legend>Special care experience (optional)</legend><div class="checks">__CHECK_SPECIAL__</div></fieldset><label>Open requests you can handle at once<input name="capacity" type="number" min="0" max="100" value="0" required></label><label>Notes (optional)<textarea name="notes" maxlength="700" placeholder="Routes, hours, certifications, insurance or restrictions"></textarea></label><div class="field-hp" aria-hidden="true"><label>Leave blank<input name="company_website" tabindex="-1" autocomplete="off"></label></div><label class="consent"><input type="checkbox" name="consent" required> I agree that my business and phone number may be shown to customers whose request I accept. I agree to be contacted about my partner application and understand that approval and any referral fee arrangement are separate. <a href="/privacy" target="_blank" rel="noopener">Privacy notice</a>.</label><p class="error" id="feedback" role="status"></p><button type="submit" class="btn block">Submit application</button></form><div class="hidden" id="success"><h3>Application received</h3><p>We'll review your service coverage and availability before approving your account. Sign in to the partner portal with the ChatGPT account matching your email to check your status. There are no automatic alerts.</p><a class="btn" href="/partner">Open partner portal</a></div></section></main><script>
+function introductoryFees(visits,rate,credits){return Math.max(0,visits-credits)*rate}
+function showExample(){
+ const n=Number(document.getElementById('calc-count').value),credits=__FREE_VISITS__;
+ document.getElementById('client-total').textContent=String(n);
+ document.getElementById('breakdown').textContent=Math.min(n,credits)+' free · '+Math.max(0,n-credits)+' billable';
+ document.getElementById('founding-price').textContent='$'+introductoryFees(n,__FOUNDER_FEE__,credits);
+ document.getElementById('standard-price').textContent='$'+introductoryFees(n,__STANDARD_FEE__,credits);
+}
+document.getElementById('calc-count').oninput=showExample;showExample();
+
+const f=document.querySelector('form'),msg=document.querySelector('#feedback');f.onsubmit=async e=>{e.preventDefault();const fd=new FormData(f),d=Object.fromEntries(fd);for(const k of ['cities','pets','sizes','services','specialties'])d[k]=fd.getAll(k);const params=new URLSearchParams(location.search),src=(params.get('utm_source')||'').toLowerCase();
+d.channel=({facebook:'Facebook',fb:'Facebook',instagram:'Instagram',ig:'Instagram',nextdoor:'Nextdoor',google:'Organic search'})[src]|| (src?'Other':'Unattributed');d.campaign=(params.get('utm_campaign')||'').toLowerCase();d.capacity=Number(d.capacity);d.consent=fd.has('consent');if(['cities','pets','sizes','services'].some(k=>!d[k].length)){msg.textContent='Select at least one city, pet type, size and service.';return}if(!d.phone||d.phone.replace(/\D/g,'').length<7){msg.textContent='Enter a business phone number with at least seven digits.';return}const b=f.querySelector('button');b.disabled=true;msg.textContent='Submitting…';try{const r=await fetch('/api/apply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}),v=await r.json();if(!r.ok)throw Error(v.error);f.classList.add('hidden');document.querySelector('#success').classList.remove('hidden');document.querySelector('#success').scrollIntoView({block:'center'})}catch(e){msg.textContent=e.message}finally{b.disabled=false}};
+</script></body></html>
